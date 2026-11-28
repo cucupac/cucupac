@@ -8,4 +8,5 @@ Previously, as Lead Blockchain Engineer at Ax Research, I launched a cross-chain
 
 I’m currently pursuing an M.S. in Computer Science (ML specialization) at Georgia Tech and hold a Mechanical Engineering degree from Purdue.
 
-Always open to building with people who think deeply about engineering, math, or hard problems.
+### Interests
+I study how AI agents form abstractions, synthesize programs, and choose actions to achieve goals under uncertainty. I’m also interested in applied mathematics, reinforcement learning (RL), and human cognition.
