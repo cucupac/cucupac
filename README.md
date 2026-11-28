@@ -2,7 +2,7 @@
 I study how AI agents form abstractions, synthesize programs, and choose actions to achieve goals under uncertainty. I’m also interested in applied mathematics, reinforcement learning (RL), and human cognition.
 
 ## Work
-I build high-performance optimal order routing systems in digital asset markets.
+I build high-performance trade routing systems in digital asset markets.
 
 ### Relay
 Member of the solving team.
